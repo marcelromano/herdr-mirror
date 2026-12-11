@@ -1,5 +1,12 @@
 # herdr-mirror
 
+## About this fork
+
+This fork of [nikok6/herdr-mirror](https://github.com/nikok6/herdr-mirror)
+maintains a Windows port. See [Windows support](WINDOWS_PORT.md) for the
+client and host directions and the [fork changelog](CHANGELOG.md) for changes.
+The upstream MIT license and copyright notice are preserved.
+
 A [herdr](https://herdr.dev) plugin that mirrors a remote herdr server's
 workspaces and agents into your local sidebar. One window shows the agents on
 every machine — blocked, working, done — with live pane content you can watch
